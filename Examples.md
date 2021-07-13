@@ -4,7 +4,14 @@ CutImage v2.0 https://github.com/mbto/CutImage
 Supported extensions: [jpg, jpeg, png, bmp, gif]
 Available processors: 4
 
-Settings(sourceDirPath=C:\Windows\Web\Wallpaper, outputDirPath=R:\out2, resolvedOutputDirPath=R:\out2\Cutted Images\06.06.2020 01;45;19 693c05, recursiveSourceDirEnabled=true, axisX=10, axisY=5, timeoutMins=10, filteredExtensions=[jpg, jpeg, png, bmp, gif])
+Source dir path 'C:\Windows\Web\Wallpaper'
+Output dir path 'R:\out2'
+Resolved output dir path: 'R:\out2\Cutted Images\06.06.2020 01;45;19 693c05'
+Recursive source dir enabled: true
+Axis X: 10
+Axis Y: 5
+Timeout mins:10
+Filtered extensions: [jpg, jpeg, png, bmp, gif])
 'Landscapes\img11.jpg' 1920x1200 -> 192x240 (10x5) 'img11.jpg 192x240 (10x5) c57af9' 50 pictures
 'Landscapes\img10.jpg' 1920x1200 -> 192x240 (10x5) 'img10.jpg 192x240 (10x5) fa88a8' 50 pictures
 'Architecture\img13.jpg' 1920x1200 -> 192x240 (10x5) 'img13.jpg 192x240 (10x5) ded575' 50 pictures
@@ -69,3 +76,26 @@ Created 2750 images
 ![](https://user-images.githubusercontent.com/8545291/83930973-f5498c80-a7a2-11ea-8102-392fa7d47e93.png)
 ![](https://user-images.githubusercontent.com/8545291/83930986-08f4f300-a7a3-11ea-9320-1dc377b5d123.png)
 ![](https://user-images.githubusercontent.com/8545291/83930940-cb906580-a7a2-11ea-94c0-a0fe2bc27cd4.png)
+
+```
+Example sorted listing:
+>dir /B /ON
+img26.jpg;001;001;001.jpg
+img26.jpg;002;002;001.jpg
+img26.jpg;003;003;001.jpg
+img26.jpg;004;004;001.jpg
+img26.jpg;005;005;001.jpg
+img26.jpg;006;006;001.jpg
+img26.jpg;007;001;002.jpg
+img26.jpg;008;002;002.jpg
+img26.jpg;009;003;002.jpg
+img26.jpg;010;004;002.jpg
+img26.jpg;011;005;002.jpg
+img26.jpg;012;006;002.jpg
+img26.jpg;013;001;003.jpg
+img26.jpg;014;002;003.jpg
+img26.jpg;015;003;003.jpg
+img26.jpg;016;004;003.jpg
+img26.jpg;017;005;003.jpg
+img26.jpg;018;006;003.jpg
+```
