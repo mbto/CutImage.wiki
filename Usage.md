@@ -7,7 +7,7 @@ Available processors: 4
 Usage: CutImage [options]
   Options:
   * -s
-      Source directory path (with images)
+      Source directory path images
     -o
       Output directory path
       Default: C:\Users\user
@@ -24,7 +24,7 @@ Usage: CutImage [options]
       Timeout of operations in minutes
       Default: 10
     -e
-      List filtered extensions in source directory. Example:
+      List of filtered extensions in source directory. Example:
       jpg,jpeg,png,bmp,gif
       Default: [jpg, jpeg, png, bmp, gif]
 ```
