@@ -1,5 +1,5 @@
 ```
-C:\>CutImage.bat -s C:\Windows\Web\Wallpaper -o R:\out2 -rs -x 10 -y 5
+C:\>CutImage.bat -s C:\Windows\Web\Wallpaper -o R:\out2 -rs true -x 10 -y 5
 CutImage v2.0 https://github.com/mbto/CutImage
 Supported extensions: [jpg, jpeg, png, bmp, gif]
 Available processors: 4
